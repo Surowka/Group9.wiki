@@ -1,5 +1,7 @@
-# _Doxygen_ is what reads in-code html
-## It's a program you can download for free
-### Here is an example I produced
+# Doxygen is what reads the in-code HTML
+## You can download it for free
+### Here is an example
 
 ![Screenshot of a Doxygen-generated HTML page](http://users.metropolia.fi/~sontras/web_images/doxygen.png)
+
+http://users.metropolia.fi/~sontras/web_images/doxygen.png
