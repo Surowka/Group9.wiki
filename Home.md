@@ -1,3 +1,5 @@
 Welcome to the Group9 wiki!
 
 Click on "Notes" on the right hand side to view classroom notes.
+
+Click on "Doxygen" to see how the in-code HTML comments work.
